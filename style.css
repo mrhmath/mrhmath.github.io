@@ -82,6 +82,45 @@ strong {
   color: inherit;
 }
 
+.home-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 2em;
+  align-items: start;
+}
+
+.home-layout figure {
+  margin: 0;
+}
+
+.home-layout img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+}
+
+.home-bio p,
+.research-page p {
+  line-height: 1.5;
+  margin: 0 0 1em;
+}
+
+.home-bio p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .home-layout figure {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+}
+
 
 a[href^="http://"]:visited,
 a[href^="https://"]:visited {
